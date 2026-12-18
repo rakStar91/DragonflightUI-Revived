@@ -24,6 +24,19 @@ local DF = LibStub('AceAddon-3.0'):GetAddon('DragonflightUI')
 -- just the one after it.
 DF.ChangelogData = {
     {
+        version = '0.51.2',
+        title = 'Raid Error Fix',
+        date = '18 December 2026',
+        intro = 'One more fix for error spam inside raids.',
+        sections = {
+            {
+                title = 'Nameplates',
+                items = {
+                    'Fixed an error spam inside dungeons and raids whenever many nameplates appear at once (for example during Kel\'Thuzad).'
+                }
+            }
+        }
+    }, {
         version = '0.51.1',
         title = 'Nameplate & Role Menu Fixes',
         date = '20 November 2026',

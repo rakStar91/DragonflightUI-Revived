@@ -1667,6 +1667,8 @@ local function ArmCompactSeedWatcher()
 
     hooksecurefunc('CompactUnitFrame_SetUpFrame', function(frame)
         if compactSeedFound or not frame then return end
+        -- Nameplates share this setup and are forbidden in instances, where any method call throws.
+        if frame.IsForbidden and frame:IsForbidden() then return end
 
         local name = frame.GetName and frame:GetName()
         if not (name and name:find('CompactParty', 1, true)) then return end
